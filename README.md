@@ -12,7 +12,7 @@
 
 <samp><a href="https://chasen-intro.vercel.app/">site</a> · <a href="https://x.com/chasen_liao">x</a> · <a href="https://chasen-clog.cc.cd/">blog</a> · <a href="https://github.com/Chasen-Liao?tab=repositories">repos</a> · <a href="mailto:2558891266@qq.com">mail</a></samp>
 
-我是 Chasen，一边实习一边构建 AI 产品与工具，关注 Agent 工作流、桌面端体验与 Context Engineering。关注广州 / 深圳的校招机会与开源合作。
+我是 Chasen，一边实习一边构建 AI 产品与工具，关注 Agent 工作流、桌面端体验与 Context Engineering。
 
 ## Works
 
