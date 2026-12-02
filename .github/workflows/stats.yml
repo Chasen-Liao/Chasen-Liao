@@ -1,0 +1,90 @@
+name: Refresh Profile Stats
+
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: profile-stats-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Generate GitHub overview
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          path: assets/stats/overview.svg
+          # Use the action's locked renderer instead of downloading the latest v2.
+          core_version: ""
+          fail_on_error: "true"
+          options: >-
+            {
+              "custom_title": "GitHub overview",
+              "card_width": 336,
+              "show_icons": true,
+              "hide_rank": true,
+              "line_height": 20,
+              "text_bold": false,
+              "disable_animations": true,
+              "theme_light": "light_github",
+              "theme_dark": "dark_github",
+              "title_color_light": "1f2328",
+              "title_color_dark": "e6edf3",
+              "bg_color_light": "f6f8fa",
+              "bg_color_dark": "161b22",
+              "border_color_light": "d0d7de",
+              "border_color_dark": "30363d",
+              "icon_color_light": "b8431a",
+              "icon_color_dark": "ff9568"
+            }
+
+      - name: Generate repository languages
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          path: assets/stats/languages.svg
+          core_version: ""
+          fail_on_error: "true"
+          options: >-
+            {
+              "custom_title": "Repository languages",
+              "card_width": 336,
+              "layout": "compact",
+              "langs_count": 6,
+              "disable_animations": true,
+              "theme_light": "light_github",
+              "theme_dark": "dark_github",
+              "title_color_light": "1f2328",
+              "title_color_dark": "e6edf3",
+              "bg_color_light": "f6f8fa",
+              "bg_color_dark": "161b22",
+              "border_color_light": "d0d7de",
+              "border_color_dark": "30363d"
+            }
+
+      - name: Check the README cards
+        run: |
+          sed -i 's/[[:blank:]]*$//' assets/stats/{overview,languages}.svg
+          node --test scripts/test-stats.mjs
+
+      - name: Commit updated cards
+        run: |
+          git add -- assets/stats/overview.svg assets/stats/languages.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile stats"
+          git push
