@@ -1,4 +1,5 @@
-<svg
+
+      <svg
         width="336"
         height="165"
         viewBox="0 0 336 165"
@@ -156,7 +157,7 @@
           data-testid="lang-progress"
           x="94.79"
           y="0"
-          width="62.34"
+          width="62.33"
           height="8"
           fill="#3572A5"
         />
@@ -164,7 +165,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="157.13"
+          x="157.12"
           y="0"
           width="47.53"
           height="8"
@@ -174,7 +175,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="204.66"
+          x="204.65"
           y="0"
           width="41.38"
           height="8"
@@ -184,7 +185,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="246.04"
+          x="246.03"
           y="0"
           width="30.93"
           height="8"
@@ -194,9 +195,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="276.96999999999997"
+          x="276.96"
           y="0"
-          width="19.03"
+          width="19.04"
           height="8"
           fill="#f1e05a"
         />
@@ -214,7 +215,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 21.80%
+        Python 21.79%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
