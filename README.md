@@ -10,7 +10,7 @@
 **AI Product Manager × Agent Engineer**<br>
 <samp>Guangzhou / Shenzhen · <a href="https://chasen-intro.vercel.app/">site</a> · <a href="https://chasen-clog.cc.cd/">blog</a> · <a href="https://x.com/chasen_liao">x</a> · <a href="https://github.com/Chasen-Liao?tab=repositories">repos</a> · <a href="mailto:2558891266@qq.com">mail</a></samp>
 
-我是 Chasen，一边实习一边做 AI 产品和工具，关注 Agent 工作流、桌面体验与 Context Engineering。
+我是 Chasen 一个简单的 AI 原住民
 
 ## Works
 
