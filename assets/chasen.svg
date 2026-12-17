@@ -1,31 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 118" width="628" height="118" role="img" aria-label="chasen">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="204" viewBox="0 0 560 204" role="img" aria-label="chasen">
   <style>
-    svg { fill: #ce326f }
-    text { font: bold 16px monospace; text-anchor: middle }
+    svg { color: #cf326f }
     @media (prefers-color-scheme: dark) {
-      svg { fill: #ff91bc }
+      svg { color: #ff95bf }
     }
     @media (prefers-reduced-motion: no-preference) {
-      g { animation: reveal 1.2s steps(60) }
-      rect { animation: cursor 1.2s steps(60) }
+      .ink {
+        stroke-dasharray: 1 1;
+        animation: write var(--time) linear var(--start) backwards;
+      }
+      .pressure {
+        animation: press 120ms ease-out calc(var(--start) + var(--time) - 40ms) backwards;
+      }
     }
-    @keyframes reveal {
-      from { clip-path: inset(0 100% 0 0) }
-      to { clip-path: inset(0 0 0 0) }
+    @keyframes write {
+      from { stroke-dashoffset: 1 }
+      to { stroke-dashoffset: 0 }
     }
-    @keyframes cursor {
-      from { transform: translateX(-598px) }
-      to { transform: translateX(0) }
+    @keyframes press {
+      from { opacity: 0 }
+      to { opacity: 1 }
     }
   </style>
-  <g transform="translate(10) skewX(-9)">
-    <text x="122 132" y="23">##</text>
-    <text x="122 132" y="35">##</text>
-    <text x="32 42 52 62 72 82 92 122 132 142 152 162 172 182 232 242 252 262 272 282 332 342 352 362 372 382 392 432 442 452 462 472 482 522 532 542 552 562 572 582" y="47">+########+#########++######+####+##+####</text>
-    <text x="22 32 122 132 182 192 282 292 322 332 422 432 482 492 522 532 582 592" y="59">##################</text>
-    <text x="22 32 122 132 182 192 232 242 252 262 272 282 292 332 342 352 362 372 382 422 432 442 452 462 472 482 492 522 532 582 592" y="71">######+########################</text>
-    <text x="22 32 122 132 182 192 222 232 282 292 382 392 422 432 522 532 582 592" y="83">##################</text>
-    <text x="32 42 52 62 72 82 92 122 132 182 192 232 242 252 262 272 282 292 322 332 342 352 362 372 382 432 442 452 462 472 482 492 522 532 582 592" y="95">+##########+############++##########</text>
+
+  <g transform="rotate(-5 280 106)" fill="currentColor" stroke-linejoin="round" stroke-linecap="round">
+    <g style="--start: 0ms; --time: 230ms">
+      <path class="ink" pathLength="1" stroke="currentColor" stroke-width="3.4" fill="none"
+            d="M93 97 C111 73 82 74 61 94 C25 129 49 151 114 105"/>
+      <path class="pressure" d="M82 81 Q62 88 52 104 Q32 139 72 129 Q27 138 47 105 Q60 86 82 81"/>
+    </g>
+    <g style="--start: 230ms; --time: 430ms">
+      <path class="ink" pathLength="1" stroke="currentColor" stroke-width="3.4" fill="none"
+            d="M114 105 C158 73 202 7 174 15 C152 21 119 91 102 130 C126 100 165 68 151 99 C138 128 145 138 181 100"/>
+      <path class="pressure" d="M164 22 C142 49 124 101 102 130 Q131 54 164 22 M151 99 Q138 131 158 121 Q133 134 151 99"/>
+    </g>
+    <g style="--start: 660ms; --time: 280ms">
+      <path class="ink" pathLength="1" stroke="currentColor" stroke-width="3.4" fill="none"
+            d="M181 100 C200 80 224 79 221 95 C223 77 193 85 175 107 C154 135 176 146 229 87 C207 128 205 149 258 102"/>
+      <path class="pressure" d="M213 84 Q187 90 175 118 Q170 130 184 126 Q159 140 170 113 Q185 85 213 84 M229 87 Q209 130 225 123 Q203 132 212 111 Z"/>
+    </g>
+    <g style="--start: 940ms; --time: 210ms">
+      <path class="ink" pathLength="1" stroke="currentColor" stroke-width="3.4" fill="none"
+            d="M258 102 Q289 74 279 79 C260 88 292 119 266 130 C249 137 238 122 249 124 C270 128 289 111 309 102"/>
+      <path class="pressure" d="M275 82 C270 96 306 133 258 131 C294 130 264 97 275 82"/>
+    </g>
+    <g style="--start: 1150ms; --time: 190ms">
+      <path class="ink" pathLength="1" stroke="currentColor" stroke-width="3.4" fill="none"
+            d="M309 102 C365 93 344 61 313 94 C280 131 308 147 364 102"/>
+      <path class="pressure" d="M333 82 C310 93 289 138 332 123 C284 142 300 94 333 82"/>
+    </g>
+    <g style="--start: 1340ms; --time: 300ms">
+      <path class="ink" pathLength="1" stroke="currentColor" stroke-width="3.4" fill="none"
+            d="M364 102 C388 82 393 67 368 128 C388 102 433 63 418 97 C389 164 483 83 526 80"/>
+      <path class="pressure" d="M385 87 Q385 111 368 128 Z M418 97 Q398 143 458 111 Q393 145 410 109 Z"/>
+    </g>
+    <g style="--start: 1770ms; --time: 320ms">
+      <path class="ink" pathLength="1" stroke="currentColor" stroke-width="2.8" fill="none"
+            d="M455 151 C432 127 187 151 112 181 Q95 188 176 177"/>
+      <path class="pressure" d="M455 151 C437 123 184 152 112 181 C211 149 431 133 455 151"/>
+    </g>
   </g>
-  <rect x="598" y="90" width="24" height="5" />
 </svg>

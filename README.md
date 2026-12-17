@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/chasen.svg" width="480" alt="chasen" /><br>
+  <img src="./assets/chasen.svg" width="332" alt="chasen" /><br>
   <samp>AI native</samp>
 </p>
 
