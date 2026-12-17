@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 118" width="628" height="118" role="img" aria-label="chasen">
+  <style>
+    svg { fill: #ce326f }
+    text { font: bold 16px monospace; text-anchor: middle }
+    @media (prefers-color-scheme: dark) {
+      svg { fill: #ff91bc }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      g { animation: reveal 1.2s steps(60) }
+      rect { animation: cursor 1.2s steps(60) }
+    }
+    @keyframes reveal {
+      from { clip-path: inset(0 100% 0 0) }
+      to { clip-path: inset(0 0 0 0) }
+    }
+    @keyframes cursor {
+      from { transform: translateX(-598px) }
+      to { transform: translateX(0) }
+    }
+  </style>
+  <g transform="translate(10) skewX(-9)">
+    <text x="122 132" y="23">##</text>
+    <text x="122 132" y="35">##</text>
+    <text x="32 42 52 62 72 82 92 122 132 142 152 162 172 182 232 242 252 262 272 282 332 342 352 362 372 382 392 432 442 452 462 472 482 522 532 542 552 562 572 582" y="47">+########+#########++######+####+##+####</text>
+    <text x="22 32 122 132 182 192 282 292 322 332 422 432 482 492 522 532 582 592" y="59">##################</text>
+    <text x="22 32 122 132 182 192 232 242 252 262 272 282 292 332 342 352 362 372 382 422 432 442 452 462 472 482 492 522 532 582 592" y="71">######+########################</text>
+    <text x="22 32 122 132 182 192 222 232 282 292 382 392 422 432 522 532 582 592" y="83">##################</text>
+    <text x="32 42 52 62 72 82 92 122 132 182 192 232 242 252 262 272 282 292 322 332 342 352 362 372 382 432 442 452 462 472 482 492 522 532 582 592" y="95">+##########+############++##########</text>
+  </g>
+  <rect x="598" y="90" width="24" height="5" />
+</svg>

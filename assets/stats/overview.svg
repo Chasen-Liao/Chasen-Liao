@@ -13,7 +13,7 @@
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #1f2328;
+            fill: #aa2864;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -46,18 +46,18 @@
     .not_bold { font-weight: 400 }
     .bold { font-weight: 700 }
     .icon {
-      fill: #b8431a;
+      fill: #d8347b;
       display: block;
     }
 
     .rank-circle-rim {
-      stroke: #1f2328;
+      stroke: #aa2864;
       fill: none;
       stroke-width: 6;
       opacity: 0.2;
     }
     .rank-circle {
-      stroke: #1f2328;
+      stroke: #aa2864;
       stroke-dasharray: 250;
       fill: none;
       stroke-width: 6;
@@ -80,8 +80,8 @@
 
 
           @media (prefers-color-scheme: dark) {
-            .header { fill: #e6edf3; }
-            .card-bg { fill: #161b22; stroke: #30363d; }
+            .header { fill: #ff99c6; }
+            .card-bg { fill: #1e1720; stroke: #4d2d40; }
 
     .stat {
       font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #9198a1;
@@ -108,18 +108,18 @@
     .not_bold { font-weight: 400 }
     .bold { font-weight: 700 }
     .icon {
-      fill: #ff9568;
+      fill: #ff88b9;
       display: block;
     }
 
     .rank-circle-rim {
-      stroke: #e6edf3;
+      stroke: #ff99c6;
       fill: none;
       stroke-width: 6;
       opacity: 0.2;
     }
     .rank-circle {
-      stroke: #e6edf3;
+      stroke: #ff99c6;
       stroke-dasharray: 250;
       fill: none;
       stroke-width: 6;
@@ -178,9 +178,9 @@
           y="0.5"
           rx="4.5"
           height="99%"
-          stroke="#d0d7de"
+          stroke="#f5d5e3"
           width="335"
-          fill="#f6f8fa"
+          fill="#fff9fc"
           stroke-opacity="1"
         />
 

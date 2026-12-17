@@ -39,14 +39,14 @@ jobs:
               "disable_animations": true,
               "theme_light": "light_github",
               "theme_dark": "dark_github",
-              "title_color_light": "1f2328",
-              "title_color_dark": "e6edf3",
-              "bg_color_light": "f6f8fa",
-              "bg_color_dark": "161b22",
-              "border_color_light": "d0d7de",
-              "border_color_dark": "30363d",
-              "icon_color_light": "b8431a",
-              "icon_color_dark": "ff9568"
+              "title_color_light": "aa2864",
+              "title_color_dark": "ff99c6",
+              "bg_color_light": "fff9fc",
+              "bg_color_dark": "1e1720",
+              "border_color_light": "f5d5e3",
+              "border_color_dark": "4d2d40",
+              "icon_color_light": "d8347b",
+              "icon_color_dark": "ff88b9"
             }
 
       - name: Generate repository languages
@@ -65,13 +65,16 @@ jobs:
               "disable_animations": true,
               "theme_light": "light_github",
               "theme_dark": "dark_github",
-              "title_color_light": "1f2328",
-              "title_color_dark": "e6edf3",
-              "bg_color_light": "f6f8fa",
-              "bg_color_dark": "161b22",
-              "border_color_light": "d0d7de",
-              "border_color_dark": "30363d"
+              "title_color_light": "aa2864",
+              "title_color_dark": "ff99c6",
+              "bg_color_light": "fff9fc",
+              "bg_color_dark": "1e1720",
+              "border_color_light": "f5d5e3",
+              "border_color_dark": "4d2d40"
             }
+
+      - name: Apply pink language palette
+        run: node scripts/style-languages.mjs
 
       - name: Check the README cards
         run: |

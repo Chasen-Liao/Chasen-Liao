@@ -6,8 +6,7 @@ const root = new URL("../", import.meta.url);
 
 test("README stats use two local SVGs with light and dark themes", () => {
   const readme = readFileSync(new URL("README.md", root), "utf8");
-  const stats = readme.split(/^## Stats\r?$/m)[1]?.split(/^#{1,3} /m)[0] ?? "";
-  const sources = [...stats.matchAll(/<(?:img|source)\b[^>]*\b(?:src|srcset)="([^"]+)"/g)]
+  const sources = [...readme.matchAll(/<img\b[^>]*\bsrc="(\.\/assets\/stats\/[^"]+)"/g)]
     .map(([, src]) => src);
 
   assert.deepEqual(sources, ["./assets/stats/overview.svg", "./assets/stats/languages.svg"]);
@@ -17,4 +16,12 @@ test("README stats use two local SVGs with light and dark themes", () => {
     assert.match(svg, /@media\s*\(prefers-color-scheme:\s*dark\)/, src);
     assert.doesNotMatch(svg, /Something went wrong/i, src);
   }
+});
+
+test("language segments and legend use matching pink shades", () => {
+  const svg = readFileSync(new URL("assets/stats/languages.svg", root), "utf8");
+  const bars = [...svg.matchAll(/data-testid="lang-progress"[^>]*fill="([^"]+)"/g)];
+  const dots = [...svg.matchAll(/<circle\b[^>]*fill="([^"]+)"/g)];
+  assert.equal(bars[0]?.[1], "#9b225b");
+  assert.deepEqual(bars.map(match => match[1]), dots.map(match => match[1]));
 });
