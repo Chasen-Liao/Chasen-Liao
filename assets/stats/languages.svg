@@ -147,7 +147,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="94.04"
+          width="92"
           height="8"
           fill="#9b225b"
         />
@@ -155,9 +155,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="94.04"
+          x="92"
           y="0"
-          width="64.09"
+          width="62.69"
           height="8"
           fill="#d23879"
         />
@@ -165,9 +165,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="158.13"
+          x="154.69"
           y="0"
-          width="47.16"
+          width="52.34"
           height="8"
           fill="#ef6397"
         />
@@ -175,9 +175,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="205.29"
+          x="207.03"
           y="0"
-          width="41.05"
+          width="40.16"
           height="8"
           fill="#fa90b6"
         />
@@ -185,9 +185,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="246.33999999999997"
+          x="247.19"
           y="0"
-          width="30.68"
+          width="30.01"
           height="8"
           fill="#ffb4ce"
         />
@@ -195,9 +195,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="277.02"
+          x="277.2"
           y="0"
-          width="18.98"
+          width="18.79"
           height="8"
           fill="#ffdae7"
         />
@@ -208,42 +208,42 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#9b225b" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Jupyter Notebook 32.88%
+        Jupyter Notebook 32.17%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#d23879" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 22.41%
+        Python 21.92%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#ef6397" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 16.49%
+        TypeScript 18.30%
       </text>
     </g>
   </g></g><g transform="translate(164, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#fa90b6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C 14.35%
+        C 14.04%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#ffb4ce" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML 10.73%
+        HTML 10.49%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#ffdae7" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 3.14%
+        JavaScript 3.07%
       </text>
     </g>
   </g></g>
